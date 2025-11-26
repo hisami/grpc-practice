@@ -1,22 +1,22 @@
-import type { ConnectRouter } from "@connectrpc/connect";
 import { fastifyConnectPlugin } from "@connectrpc/connect-fastify";
-import fastify from "fastify";
-import { calcServiceImpl } from "./calc-service";
-import type { CalculatorService } from "./gen/ts/calc/v1/calc_connect";
+import { createValidateInterceptor } from "@connectrpc/validate";
+import { fastify } from "fastify";
+import routes from "./connect";
 
 async function main() {
-	const server = fastify({ http2: true });
-
-	// サービス定義と実装を紐づける
-	const routes = (router: ConnectRouter) => {
-		router.service(CalculatorService, calcServiceImpl);
-	};
-
-	await server.register(fastifyConnectPlugin, { routes });
-
-	// サーバの起動
+	const server = fastify();
+	await server.register(fastifyConnectPlugin, {
+		// Validation via Protovalidate is almost always recommended
+		interceptors: [createValidateInterceptor()],
+		routes,
+	});
+	server.get("/", (_, reply) => {
+		reply.type("text/plain");
+		reply.send("Hello World!");
+	});
 	await server.listen({ host: "localhost", port: 8080 });
 	console.log("server is listening at", server.addresses());
 }
-
-main();
+// You can remove the main() wrapper if you set type: module in your package.json,
+// and update your tsconfig.json with target: es2017 and module: es2022.
+void main();
