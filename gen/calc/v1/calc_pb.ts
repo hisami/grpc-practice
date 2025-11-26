@@ -10,7 +10,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file calc/v1/calc.proto.
  */
 export const file_calc_v1_calc: GenFile = /*@__PURE__*/
-  fileDesc("ChJjYWxjL3YxL2NhbGMucHJvdG8SB2NhbGMudjEiIgoKQWRkUmVxdWVzdBIJCgFhGAEgASgFEgkKAWIYAiABKAUiHQoLQWRkUmVzcG9uc2USDgoGcmVzdWx0GAEgASgFMkUKEUNhbGN1bGF0b3JTZXJ2aWNlEjAKA0FkZBITLmNhbGMudjEuQWRkUmVxdWVzdBoULmNhbGMudjEuQWRkUmVzcG9uc2VCVQoLY29tLmNhbGMudjFCCUNhbGNQcm90b1ABogIDQ1hYqgIHQ2FsYy5WMcoCB0NhbGNcVjHiAhNDYWxjXFYxXEdQQk1ldGFkYXRh6gIIQ2FsYzo6VjFiBnByb3RvMw");
+  fileDesc("ChJjYWxjL3YxL2NhbGMucHJvdG8SB2NhbGMudjEiIgoKQWRkUmVxdWVzdBIJCgFhGAEgASgFEgkKAWIYAiABKAUiHQoLQWRkUmVzcG9uc2USDgoGcmVzdWx0GAEgASgFMkUKEUNhbGN1bGF0b3JTZXJ2aWNlEjAKA0FkZBITLmNhbGMudjEuQWRkUmVxdWVzdBoULmNhbGMudjEuQWRkUmVzcG9uc2ViBnByb3RvMw");
 
 /**
  * 足し算リクエスト
