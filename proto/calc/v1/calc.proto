@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package calc.v1;
+
+// Calculator サービス
+service CalculatorService {
+  // 2つの数値を足し算
+  rpc Add(AddRequest) returns (AddResponse);
+}
+
+// 足し算リクエスト
+message AddRequest {
+  int32 a = 1;
+  int32 b = 2;
+}
+
+// 足し算レスポンス
+message AddResponse {
+  int32 result = 1;
+}
