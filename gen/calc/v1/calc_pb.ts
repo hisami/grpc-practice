@@ -10,7 +10,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file calc/v1/calc.proto.
  */
 export const file_calc_v1_calc: GenFile = /*@__PURE__*/
-  fileDesc("ChJjYWxjL3YxL2NhbGMucHJvdG8SB2NhbGMudjEiIgoKQWRkUmVxdWVzdBIJCgFhGAEgASgFEgkKAWIYAiABKAUiHQoLQWRkUmVzcG9uc2USDgoGcmVzdWx0GAEgASgFMkUKEUNhbGN1bGF0b3JTZXJ2aWNlEjAKA0FkZBITLmNhbGMudjEuQWRkUmVxdWVzdBoULmNhbGMudjEuQWRkUmVzcG9uc2ViBnByb3RvMw");
+  fileDesc("ChJjYWxjL3YxL2NhbGMucHJvdG8SB2NhbGMudjEiLQoKQWRkUmVxdWVzdBIJCgFhGAEgASgFEgkKAWIYAiABKAUSCQoBYxgDIAEoBSIdCgtBZGRSZXNwb25zZRIOCgZyZXN1bHQYASABKAUyRQoRQ2FsY3VsYXRvclNlcnZpY2USMAoDQWRkEhMuY2FsYy52MS5BZGRSZXF1ZXN0GhQuY2FsYy52MS5BZGRSZXNwb25zZWIGcHJvdG8z");
 
 /**
  * 足し算リクエスト
@@ -27,6 +27,11 @@ export type AddRequest = Message<"calc.v1.AddRequest"> & {
    * @generated from field: int32 b = 2;
    */
   b: number;
+
+  /**
+   * @generated from field: int32 c = 3;
+   */
+  c: number;
 };
 
 /**
@@ -62,7 +67,7 @@ export const AddResponseSchema: GenMessage<AddResponse> = /*@__PURE__*/
  */
 export const CalculatorService: GenService<{
   /**
-   * 2つの数値を足し算
+   * 3つの数値を足し算
    *
    * @generated from rpc calc.v1.CalculatorService.Add
    */

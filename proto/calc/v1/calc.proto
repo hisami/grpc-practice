@@ -4,7 +4,7 @@ package calc.v1;
 
 // Calculator サービス
 service CalculatorService {
-  // 2つの数値を足し算
+  // 3つの数値を足し算
   rpc Add(AddRequest) returns (AddResponse);
 }
 
@@ -12,6 +12,7 @@ service CalculatorService {
 message AddRequest {
   int32 a = 1;
   int32 b = 2;
+  int32 c = 3;
 }
 
 // 足し算レスポンス

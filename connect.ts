@@ -5,7 +5,7 @@ export default (router: ConnectRouter) =>
 	router.service(CalculatorService, {
 		add(req: AddRequest, context) {
 			return {
-				result: req.a + req.b,
+				result: req.a + req.b + req.c,
 			};
 		},
 	});
