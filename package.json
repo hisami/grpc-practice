@@ -1,4 +1,8 @@
 {
+  "scripts": {
+    "test": "node --import tsx --test '**/*.test.ts'",
+    "lint": "tsc --noEmit"
+  },
   "dependencies": {
     "@bufbuild/protobuf": "^2.10.1",
     "@connectrpc/connect-fastify": "^2.1.1",
@@ -9,6 +13,8 @@
     "@bufbuild/protoc-gen-es": "^2.10.1",
     "@connectrpc/connect": "^2.1.1",
     "@connectrpc/validate": "^0.2.0",
+    "@types/node": "^24.10.1",
+    "tsx": "^4.20.6",
     "typescript": "^5.9.3"
   }
 }
